@@ -1,0 +1,188 @@
+{
+    "programs": [
+        {
+            "code": "BSIT",
+            "name": "BS in Information Technology",
+            "description": "Focuses on software development and programming"
+        }
+    ],
+    "subjects": [
+        {
+            "code": "IT CP11",
+            "title": "Computer Programming 1",
+            "year_level": 1,
+            "semester": 1
+        },
+        {
+            "code": "IT IC11",
+            "title": "Introduction to Computing",
+            "year_level": 1,
+            "semester": 1
+        },
+        {
+            "code": "IT CP12",
+            "title": "Computer Programming 2",
+            "year_level": 1,
+            "semester": 2
+        },
+        {
+            "code": "IT HCI 21",
+            "title": "Introduction to Human Computer Interaction",
+            "year_level": 1,
+            "semester": 2
+        },
+        {
+            "code": "IT IM 21",
+            "title": "Information Management",
+            "year_level": 2,
+            "semester": 1
+        },
+        {
+            "code": "IT OOP 21",
+            "title": "Object Oriented Programming",
+            "year_level": 2,
+            "semester": 1
+        },
+        {
+            "code": "IT PT 21",
+            "title": "Platform Technologies",
+            "year_level": 2,
+            "semester": 1
+        },
+        {
+            "code": "IT WST 21",
+            "title": "Web Systems and Technologies",
+            "year_level": 2,
+            "semester": 1
+        },
+        {
+            "code": "IT ADS 22",
+            "title": "Advanced Database Systems",
+            "year_level": 2,
+            "semester": 2
+        },
+        {
+            "code": "IT ADET 22",
+            "title": "Application Development and Emerging Technologies",
+            "year_level": 2,
+            "semester": 2
+        },
+        {
+            "code": "IT DSA 22",
+            "title": "Data Structures and Algorithms",
+            "year_level": 2,
+            "semester": 2
+        },
+        {
+            "code": "IT HCI 22",
+            "title": "Human and Computer Interaction 2",
+            "year_level": 2,
+            "semester": 2
+        },
+        {
+            "code": "IT IPT 22",
+            "title": "Integrative Programming and Technologies 1",
+            "year_level": 2,
+            "semester": 2
+        },
+        {
+            "code": "IT SIA 22",
+            "title": "System Integration and Architecture 1",
+            "year_level": 2,
+            "semester": 2
+        },
+        {
+            "code": "IT EVD 31",
+            "title": "Event Driven Programming",
+            "year_level": 3,
+            "semester": 1
+        },
+        {
+            "code": "IT IAS 31",
+            "title": "Information Assurance and Security 1",
+            "year_level": 3,
+            "semester": 1
+        },
+        {
+            "code": "IT NET 31",
+            "title": "Networking 31",
+            "year_level": 3,
+            "semester": 1
+        },
+        {
+            "code": "IT SIA 31",
+            "title": "System Integration and Architecture 2",
+            "year_level": 3,
+            "semester": 1
+        },
+        {
+            "code": "IT SPI 31",
+            "title": "Social and Professional Issues",
+            "year_level": 3,
+            "semester": 1
+        },
+        {
+            "code": "IT IAS 32",
+            "title": "Information Assurance and Security 2",
+            "year_level": 3,
+            "semester": 2
+        },
+        {
+            "code": "IT IPT 32",
+            "title": "Integrative Programming and Technologies 2",
+            "year_level": 3,
+            "semester": 2
+        },
+        {
+            "code": "IT NET 32",
+            "title": "Networking 2",
+            "year_level": 3,
+            "semester": 2
+        },
+        {
+            "code": "IT CAP 41",
+            "title": "Capstone Project 1",
+            "year_level": 4,
+            "semester": 1
+        },
+        {
+            "code": "IT SAM 41",
+            "title": "Systems Administration and Maintenance",
+            "year_level": 4,
+            "semester": 1
+        },
+        {
+            "code": "IT CAP 42",
+            "title": "Capstone Project 2",
+            "year_level": 4,
+            "semester": 2
+        }
+    ],
+    "mappings": [
+        { "program": "BSIT", "subject": "IT CP11", "is_core": true },
+        { "program": "BSIT", "subject": "IT IC11", "is_core": true },
+        { "program": "BSIT", "subject": "IT CP12", "is_core": true },
+        { "program": "BSIT", "subject": "IT HCI 21", "is_core": true },
+        { "program": "BSIT", "subject": "IT IM 21", "is_core": true },
+        { "program": "BSIT", "subject": "IT OOP 21", "is_core": true },
+        { "program": "BSIT", "subject": "IT PT 21", "is_core": true },
+        { "program": "BSIT", "subject": "IT WST 21", "is_core": true },
+        { "program": "BSIT", "subject": "IT ADS 22", "is_core": true },
+        { "program": "BSIT", "subject": "IT ADET 22", "is_core": true },
+        { "program": "BSIT", "subject": "IT DSA 22", "is_core": true },
+        { "program": "BSIT", "subject": "IT HCI 22", "is_core": true },
+        { "program": "BSIT", "subject": "IT IPT 22", "is_core": true },
+        { "program": "BSIT", "subject": "IT SIA 22", "is_core": true },
+        { "program": "BSIT", "subject": "IT EVD 31", "is_core": true },
+        { "program": "BSIT", "subject": "IT IAS 31", "is_core": true },
+        { "program": "BSIT", "subject": "IT NET 31", "is_core": true },
+        { "program": "BSIT", "subject": "IT SIA 31", "is_core": true },
+        { "program": "BSIT", "subject": "IT SPI 31", "is_core": true },
+        { "program": "BSIT", "subject": "IT IAS 32", "is_core": true },
+        { "program": "BSIT", "subject": "IT IPT 32", "is_core": true },
+        { "program": "BSIT", "subject": "IT NET 32", "is_core": true },
+        { "program": "BSIT", "subject": "IT CAP 41", "is_core": true },
+        { "program": "BSIT", "subject": "IT SAM 41", "is_core": true },
+        { "program": "BSIT", "subject": "IT CAP 42", "is_core": true }
+    ]
+}
